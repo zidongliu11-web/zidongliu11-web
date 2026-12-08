@@ -4,7 +4,7 @@
 
 > 🌐 **Studio Hub (All 9 Live MIT Tools & Micro-Gig Menu)**: [https://zidliu11-ops.github.io/](https://zidliu11-ops.github.io/)  
 > 📧 **Direct Email (Same-day response & runnable demo)**: `zid.liu11@gmail.com`  
-> ⭐ **5 Flagship Tools Listed** on [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) (62.5k★) · **9 Public MIT Tools (`HTTP 200`)** · **76+ Automated Tests Passing** · **2 MERGED External Engineering PRs** · **2 MERGED Weekly Features** · **[39 Live B2B Web Previews ↗](https://zidongliu11-web.github.io/web-previews/)**
+> ⭐ **5 Flagship Tools Listed** on [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) (62.5k★) · **9 Public MIT Tools (`HTTP 200`)** · **76+ Automated Tests Passing** · **2 MERGED External Engineering PRs** · **2 MERGED Weekly Features** · **[55 Live B2B & SMB Web Previews ↗](https://zidongliu11-web.github.io/web-previews/)**
 
 ---
 
@@ -23,7 +23,7 @@ All browser tools run **100% locally (`Network = 0`, zero upload, works offline)
 | 7 | **📋 ReportAutoFill 多部门模板填表器** | Offline single-file (`Network = 0`) batch template renderer (`{{field}}` / `[字段]` + CSV/TSV/JSON) built for air-gapped or restricted enterprise intranets | `11/11` unit tests PASS · Listed on `1c7` | **[Live App ↗](https://zidliu11-ops.github.io/report-autofill/)** · [Source (MIT)](https://github.com/zidliu11-ops/zidliu11-ops.github.io) |
 | 8 | **🃏 红薯卡 CardCraft v1.2** | Zero-dependency native Canvas Markdown → 1080×1440 (3:4) magazine-style knowledge card PNG generator with CJK/Latin smart pagination (free watermark-free export) | `Network = 0` · Listed on `1c7` | **[Live App ↗](https://zidliu11-ops.github.io/cardcraft/)** · [Repo (MIT)](https://github.com/zidliu11-ops/cardcraft) |
 | 9 | **⚙️ TwinCraft 3D** | Industrial centrifugal pump (ISW-200) interactive 8-part 3D exploded view, clickable BOM/SOP inspection, bearing overheat alert & native 6s WebM video recording | Interactive WebGL · MIT | **[Live 3D Demo ↗](https://zidliu11-ops.github.io/twincraft-3d/)** · [Repo (MIT)](https://github.com/zidliu11-ops/twincraft-3d) |
-| 10 | **🏭 39-Site B2B & SMB Interactive Preview Gallery** | 39 live responsive industry web apps with 30s calculators/RFQ configurators (North American mortgage, real estate, renovation, CPA, education + China B2B export & Industrial Valve WP kit) | `39/39 HTTP 200` · MIT | **[Live Gallery ↗](https://zidongliu11-web.github.io/web-previews/)** · [Industrial Valve B2B](https://zidongliu11-web.github.io/web-previews/industrial-valve-b2b/) |
+| 10 | **🏭 55-Site B2B & SMB Interactive Preview Gallery** | 55 live responsive industry web apps with 30s calculators/RFQ configurators (North American mortgage, real estate, renovation, CPA, education + China B2B export & Industrial Valve WP kit) | `55/55 HTTP 200` · MIT | **[Live Gallery ↗](https://zidongliu11-web.github.io/web-previews/)** · [Industrial Valve B2B](https://zidongliu11-web.github.io/web-previews/industrial-valve-b2b/) |
 | 11 | **✍️ Agentic Story Editor** | Interactive AI narrative workbench with explicit Draft Schema / AI Tool Patch / Runtime State contracts, SSRF/CORS/key-leak hardening & responsive 390px mobile dual-view | `19/19` unit tests PASS · MIT | **[Live App ↗](https://zidongliu11-web.github.io/agentic-story-editor/)** · [Repo (MIT)](https://github.com/zidongliu11-web/agentic-story-editor) |
 
 ---
